@@ -1,6 +1,6 @@
 # Can a Model Beat "Tomorrow = Today"? Forecasting Stock Prices with ARIMA and LSTM
 
-<!-- Add a screenshot here: the LSTM "Predictions vs Actual" chart from Dynamic Daily Stocks All.ipynb works well -->
+<img width="979" height="487" alt="Screenshot 2026-12-11 at 12 38 06 PM" src="https://github.com/user-attachments/assets/c1a2a8e6-6047-4daf-aa15-cdc856e3b944" />
 
 ## The question
 
